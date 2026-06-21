@@ -1,0 +1,12 @@
+name: peptide-protocol-library
+
+services:
+  peptide-protocol-library:
+    build: .
+    container_name: peptide-protocol-library
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    environment:
+      PROTOCOL_LIBRARY_HOST: "0.0.0.0"
+      PROTOCOL_LIBRARY_PORT: "8090"

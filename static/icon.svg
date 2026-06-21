@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Peptide Protocol Library">
+  <rect width="128" height="128" rx="26" fill="#315f94"/>
+  <path d="M40 24h38l14 14v66H40z" fill="#fff"/>
+  <path d="M78 24v16h16" fill="#d8e7f6"/>
+  <path d="M52 54h28M52 66h28M52 78h20" stroke="#315f94" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="91" cy="91" r="18" fill="#f4c95d"/>
+  <path d="M91 80v22M80 91h22" stroke="#315f94" stroke-width="7" stroke-linecap="round"/>
+</svg>

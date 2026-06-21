@@ -1,0 +1,30 @@
+name: peptide-protocol-library
+
+services:
+  peptide-protocol-library:
+    image: ghcr.io/skrems/peptide-protocol-library:v1.0
+    container_name: peptide-protocol-library
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    environment:
+      PROTOCOL_LIBRARY_HOST: "0.0.0.0"
+      PROTOCOL_LIBRARY_PORT: "8090"
+
+x-casaos:
+  architectures:
+    - amd64
+  main: peptide-protocol-library
+  author: skrems
+  category: Utilities
+  description:
+    en_us: Public read-only peptide protocol reference library.
+  developer: skrems
+  icon: https://raw.githubusercontent.com/skrems/peptide-protocol-library/main/static/icon.svg
+  index: /
+  port_map: "8090"
+  scheme: http
+  tagline:
+    en_us: Read-only protocol notes and reference information.
+  title:
+    en_us: Peptide Protocol Library
